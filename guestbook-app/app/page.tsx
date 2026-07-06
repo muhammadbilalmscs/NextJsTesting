@@ -58,6 +58,15 @@ export default function Home() {
           >
             Documentation
           </a>
+
+            <a
+          
+            href="/about"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            testing
+          </a>
         </div>
       </main>
     </div>
